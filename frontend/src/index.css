@@ -1,0 +1,133 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e5e5d5, #f0f0e0);
+    color: #333;
+    padding: 20px;
+}
+
+.app {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #f4f4dc;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    text-align: center;
+    color: #556b2f;
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #6b8e23;
+    border-bottom: 2px solid #6b8e23;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.diary-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+    background: #dcdcb0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.diary-form:hover {
+    transform: translateY(-2px);
+}
+
+.diary-form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+    color: #333;
+}
+
+.diary-form input,
+.diary-form textarea,
+.diary-form select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #999;
+    font-size: 1rem;
+    background: #f9f9dc;
+    transition: border-color 0.2s ease;
+}
+
+.diary-form input:focus,
+.diary-form textarea:focus,
+.diary-form select:focus {
+    outline: none;
+    border-color: #6b8e23;
+}
+
+.diary-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.diary-form button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #556b2f;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.diary-form button:hover {
+    background-color: #6b8e23;
+    transform: translateY(-2px);
+}
+
+.entries {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.entry {
+    background: #f9f9dc;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.entry:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.entry strong {
+    font-size: 1.15rem;
+    color: #556b2f;
+}
+
+.entry p {
+    margin: 8px 0;
+    color: #444;
+}
+
+.entry small {
+    display: block;
+    margin-top: 5px;
+    color: #777;
+}
+
+.error {
+    color: darkred;
+    font-weight: bold;
+    margin-top: 5px;
+}
